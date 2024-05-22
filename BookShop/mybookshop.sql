@@ -10,7 +10,7 @@ Target Server Type    : MYSQL
 Target Server Version : 50744
 File Encoding         : 65001
 
-Date: 2024-05-22 16:18:07
+Date: 2024-05-24 16:59:16
 */
 
 SET FOREIGN_KEY_CHECKS=0;
@@ -1127,9 +1127,9 @@ DROP TABLE IF EXISTS `categories`;
 CREATE TABLE `categories` (
   `Id` int(11) NOT NULL AUTO_INCREMENT,
   `Name` varchar(200) NOT NULL,
-  `DeleteFlag` int(10) unsigned zerofill DEFAULT NULL,
+  `DeleteFlag` int(10) unsigned zerofill DEFAULT '0000000000',
   PRIMARY KEY (`Id`) USING BTREE
-) ENGINE=InnoDB AUTO_INCREMENT=57 DEFAULT CHARSET=utf8 ROW_FORMAT=DYNAMIC;
+) ENGINE=InnoDB AUTO_INCREMENT=60 DEFAULT CHARSET=utf8 ROW_FORMAT=DYNAMIC;
 
 -- ----------------------------
 -- Records of categories
@@ -1153,7 +1153,6 @@ INSERT INTO `categories` VALUES ('35', 'WINDOWS', '0000000000');
 INSERT INTO `categories` VALUES ('38', '电子商务', '0000000000');
 INSERT INTO `categories` VALUES ('54', '12', '0000000000');
 INSERT INTO `categories` VALUES ('55', 'ASP.NET 2', '0000000000');
-INSERT INTO `categories` VALUES ('56', '尝试', null);
 
 -- ----------------------------
 -- Table structure for orderbooks
@@ -3715,9 +3714,9 @@ DROP TABLE IF EXISTS `publishers`;
 CREATE TABLE `publishers` (
   `Id` int(11) NOT NULL AUTO_INCREMENT,
   `Name` varchar(200) NOT NULL,
-  `DeleteFlag` int(11) unsigned zerofill DEFAULT NULL,
+  `DeleteFlag` int(11) unsigned zerofill DEFAULT '00000000000',
   PRIMARY KEY (`Id`) USING BTREE
-) ENGINE=InnoDB AUTO_INCREMENT=82 DEFAULT CHARSET=utf8 ROW_FORMAT=DYNAMIC;
+) ENGINE=InnoDB AUTO_INCREMENT=83 DEFAULT CHARSET=utf8 ROW_FORMAT=DYNAMIC;
 
 -- ----------------------------
 -- Records of publishers
@@ -3802,7 +3801,8 @@ INSERT INTO `publishers` VALUES ('77', '航空工业出版社', '00000000000');
 INSERT INTO `publishers` VALUES ('78', '科学普及出版社', '00000000000');
 INSERT INTO `publishers` VALUES ('79', '中华工商联合出版社', '00000000000');
 INSERT INTO `publishers` VALUES ('80', '三秦出版社', '00000000000');
-INSERT INTO `publishers` VALUES ('81', 'ceshi', null);
+INSERT INTO `publishers` VALUES ('81', 'ceshi', '00000000000');
+INSERT INTO `publishers` VALUES ('82', '111', '00000000000');
 
 -- ----------------------------
 -- Table structure for readercomments

@@ -2,6 +2,10 @@
 
 ## 介绍
 ASP.NET应用系统设计与开发实战项目BookShop，完整项目在BookShop目录下
+| 配置环境             |       |
+| -------------------- | ----- |
+| .NET Framework版本号 | 4.5.2 |
+| mysql-connection-net | 6.9.6 |
 ## 项目演示 ##
 ### 当当网上书店首页 ###
 
@@ -66,9 +70,25 @@ ASP.NET应用系统设计与开发实战项目BookShop，完整项目在BookShop
 
 ![image-20240517173639044](./BookShop/BookShop.WebUI/Images/README/image-20240517173639044.png)
 
+#### 添加图书分类 ####
+
+![image-20240524164514866](./BookShop/BookShop.WebUI/Images/README/image-20240524164514866.png)
+
+#### 编辑图书分类 ####
+
+![image-20240524164606553](./BookShop/BookShop.WebUI/Images/README/image-20240524164606553.png)
+
 ### 管理员出版社管理 ###
 
 ![image-20240517173728364](./BookShop/BookShop.WebUI/Images/README/image-20240517173728364.png)
+
+#### 新增出版社 ####
+
+![image-20240524164702257](./BookShop/BookShop.WebUI/Images/README/image-20240524164702257.png)
+
+#### 编辑出版社 ####
+
+![image-20240524164730523](./BookShop/BookShop.WebUI/Images/README/image-20240524164730523.png)
 
 ### 管理员图书管理 ###
 
@@ -93,6 +113,11 @@ ASP.NET应用系统设计与开发实战项目BookShop，完整项目在BookShop
 #### 订单详细信息 ####
 
 ![image-20240522150240729](./BookShop/BookShop.WebUI/Images/README/image-20240522150240729.png)
+
+## 数据库结构图 ##
+
+![image-20240529142752311](./BookShop/BookShop.WebUI/Images/README/image-20240529142752311.png)
+
 
 ## 项目特点 ##
 
@@ -163,5 +188,5 @@ ASP.NET应用系统设计与开发实战项目BookShop，完整项目在BookShop
 
 ## 参与贡献
 
-[张德鑫]([zdx-1 (zdx-1) - Gitee.com](https://gitee.com/zdx-1)) 202204102013
+[张德鑫]([zdx-1 (zdx-1) - Gitee.com](https://gitee.com/zdx-1))
 
