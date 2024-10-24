@@ -37,3 +37,11 @@ E:\asp.net\BookShop\BookShop.Common\obj\Debug\BookShop.Common.csproj.CoreCompile
 E:\asp.net\BookShop\BookShop.Common\obj\Debug\BookShop.Common.csproj.CopyComplete
 E:\asp.net\BookShop\BookShop.Common\obj\Debug\BookShop.Common.dll
 E:\asp.net\BookShop\BookShop.Common\obj\Debug\BookShop.Common.pdb
+E:\BookShop\BookShop\BookShop.Common\bin\Debug\BookShop.Common.dll
+E:\BookShop\BookShop\BookShop.Common\bin\Debug\BookShop.Common.pdb
+E:\BookShop\BookShop\BookShop.Common\bin\Debug\MySql.Data.dll
+E:\BookShop\BookShop\BookShop.Common\obj\Debug\BookShop.Common.csproj.AssemblyReference.cache
+E:\BookShop\BookShop\BookShop.Common\obj\Debug\BookShop.Common.csproj.CoreCompileInputs.cache
+E:\BookShop\BookShop\BookShop.Common\obj\Debug\BookShop.CD8A75C5.Up2Date
+E:\BookShop\BookShop\BookShop.Common\obj\Debug\BookShop.Common.dll
+E:\BookShop\BookShop\BookShop.Common\obj\Debug\BookShop.Common.pdb

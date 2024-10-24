@@ -69,3 +69,15 @@ E:\asp.net\BookShop\BookShop.DAL\obj\Debug\BookShop.DAL.csproj.CoreCompileInputs
 E:\asp.net\BookShop\BookShop.DAL\obj\Debug\BookShop.DAL.csproj.CopyComplete
 E:\asp.net\BookShop\BookShop.DAL\obj\Debug\BookShop.DAL.dll
 E:\asp.net\BookShop\BookShop.DAL\obj\Debug\BookShop.DAL.pdb
+E:\BookShop\BookShop\BookShop.DAL\bin\Debug\BookShop.DAL.dll
+E:\BookShop\BookShop\BookShop.DAL\bin\Debug\BookShop.DAL.pdb
+E:\BookShop\BookShop\BookShop.DAL\bin\Debug\BookShop.Common.dll
+E:\BookShop\BookShop\BookShop.DAL\bin\Debug\BookShop.Model.dll
+E:\BookShop\BookShop\BookShop.DAL\bin\Debug\MySql.Data.dll
+E:\BookShop\BookShop\BookShop.DAL\bin\Debug\BookShop.Common.pdb
+E:\BookShop\BookShop\BookShop.DAL\bin\Debug\BookShop.Model.pdb
+E:\BookShop\BookShop\BookShop.DAL\obj\Debug\BookShop.DAL.csproj.AssemblyReference.cache
+E:\BookShop\BookShop\BookShop.DAL\obj\Debug\BookShop.DAL.csproj.CoreCompileInputs.cache
+E:\BookShop\BookShop\BookShop.DAL\obj\Debug\BookShop.A36DAD84.Up2Date
+E:\BookShop\BookShop\BookShop.DAL\obj\Debug\BookShop.DAL.dll
+E:\BookShop\BookShop\BookShop.DAL\obj\Debug\BookShop.DAL.pdb

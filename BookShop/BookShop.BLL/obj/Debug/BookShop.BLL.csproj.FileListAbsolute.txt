@@ -81,3 +81,17 @@ E:\asp.net\BookShop\BookShop.BLL\obj\Debug\BookShop.BLL.csproj.CoreCompileInputs
 E:\asp.net\BookShop\BookShop.BLL\obj\Debug\BookShop.BLL.csproj.CopyComplete
 E:\asp.net\BookShop\BookShop.BLL\obj\Debug\BookShop.BLL.dll
 E:\asp.net\BookShop\BookShop.BLL\obj\Debug\BookShop.BLL.pdb
+E:\BookShop\BookShop\BookShop.BLL\bin\Debug\BookShop.BLL.dll
+E:\BookShop\BookShop\BookShop.BLL\bin\Debug\BookShop.BLL.pdb
+E:\BookShop\BookShop\BookShop.BLL\bin\Debug\BookShop.DAL.dll
+E:\BookShop\BookShop\BookShop.BLL\bin\Debug\BookShop.Model.dll
+E:\BookShop\BookShop\BookShop.BLL\bin\Debug\BookShop.Common.dll
+E:\BookShop\BookShop\BookShop.BLL\bin\Debug\MySql.Data.dll
+E:\BookShop\BookShop\BookShop.BLL\bin\Debug\BookShop.DAL.pdb
+E:\BookShop\BookShop\BookShop.BLL\bin\Debug\BookShop.Model.pdb
+E:\BookShop\BookShop\BookShop.BLL\bin\Debug\BookShop.Common.pdb
+E:\BookShop\BookShop\BookShop.BLL\obj\Debug\BookShop.BLL.csproj.AssemblyReference.cache
+E:\BookShop\BookShop\BookShop.BLL\obj\Debug\BookShop.BLL.csproj.CoreCompileInputs.cache
+E:\BookShop\BookShop\BookShop.BLL\obj\Debug\BookShop.A9925231.Up2Date
+E:\BookShop\BookShop\BookShop.BLL\obj\Debug\BookShop.BLL.dll
+E:\BookShop\BookShop\BookShop.BLL\obj\Debug\BookShop.BLL.pdb

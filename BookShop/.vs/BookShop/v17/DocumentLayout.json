@@ -1,0 +1,108 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\BookShop\\BookShop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|BookShop.Common||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F786475-DA11-40F2-BE2F-D2458A2D6875}|E:\\BookShop\\BookShop\\BookShop.WebUI|e:\\bookshop\\bookshop\\bookshop.webui\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{5F786475-DA11-40F2-BE2F-D2458A2D6875}|E:\\BookShop\\BookShop\\BookShop.WebUI|solutionrelative:bookshop.webui\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F786475-DA11-40F2-BE2F-D2458A2D6875}|E:\\BookShop\\BookShop\\BookShop.WebUI|e:\\bookshop\\bookshop\\bookshop.webui\\adminplatform\\adminlogin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{5F786475-DA11-40F2-BE2F-D2458A2D6875}|E:\\BookShop\\BookShop\\BookShop.WebUI|solutionrelative:bookshop.webui\\adminplatform\\adminlogin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F786475-DA11-40F2-BE2F-D2458A2D6875}|E:\\asp.net\\BookShop\\BookShop.WebUI|E:\\BookShop\\BookShop\\bookshop.webui\\memberportal\\userlogin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{5F786475-DA11-40F2-BE2F-D2458A2D6875}|E:\\asp.net\\BookShop\\BookShop.WebUI|solutionrelative:bookshop.webui\\memberportal\\userlogin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CF99FAE-FCFD-4DE4-BEDA-64F16C60092C}|BookShop.Common\\BookShop.Common.csproj|e:\\bookshop\\bookshop\\bookshop.common\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|5e9a8ac2-4f34-4521-858f-4c248ba31532"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 69,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BookShop.Common",
+              "DocumentMoniker": "E:\\BookShop\\BookShop\\BookShop.Common\\BookShop.Common.csproj",
+              "RelativeDocumentMoniker": "BookShop.Common\\BookShop.Common.csproj",
+              "ToolTip": "E:\\BookShop\\BookShop\\BookShop.Common\\BookShop.Common.csproj",
+              "RelativeToolTip": "BookShop.Common\\BookShop.Common.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2024-10-24T12:20:52.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "web.config",
+              "DocumentMoniker": "E:\\BookShop\\BookShop\\BookShop.WebUI\\web.config",
+              "RelativeDocumentMoniker": "BookShop.WebUI\\web.config",
+              "ToolTip": "E:\\BookShop\\BookShop\\BookShop.WebUI\\web.config",
+              "RelativeToolTip": "BookShop.WebUI\\web.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAABZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2024-10-24T12:11:23.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserLogin.aspx",
+              "DocumentMoniker": "E:\\BookShop\\BookShop\\BookShop.WebUI\\MemberPortal\\UserLogin.aspx",
+              "RelativeDocumentMoniker": "BookShop.WebUI\\MemberPortal\\UserLogin.aspx",
+              "ToolTip": "E:\\BookShop\\BookShop\\BookShop.WebUI\\MemberPortal\\UserLogin.aspx",
+              "RelativeToolTip": "BookShop.WebUI\\MemberPortal\\UserLogin.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAARSSURBVEhLrVbLT2NVGP/dR1\u002BUglJahkcZy4CJVlwMLowzmPpYaJSMC0HDaly4YadLXTgudOPoP\u002BBqXGgCY6IxBiZxZMjM0GgGDQMopgNleBRa2mHa0tve3pffOXPFEgsMib/k5H7n3HO\u002Bx\u002B/7vnOvgBrI5/NPyrI8SmLkwcqx8IdhGEM\u002Bn2\u002BBTQ41MDc3F6Fhrx4MSZLg9XrR09ODcDi8TWfHaG3M4/Fck\u002B09NcGUj42Nwe/3wyE77NX9yOVzKJVKfE80GmWGAoQRemWRo\u002BlDDTCwg\u002BfPv4PWE632yn6MT4zjypUJZLNZxGIxFAoFDAwMIBgMDjmdzqho7zsQzHOmPBQK1RyNjY2wLAuapiGdTmN\u002Bfh6Tk5NIJBIBOh450sBxwKhKJpOYmppCPB7na/\u002BrAQZd1zldxWKRz/dyQAkJUOYHSQwKgtBMYQe7urp46FRyEEWRU8FGNZ6KUCW/9bY9Iz25HKZj06BS5XNepky5JUnPwsIXRd3qzldMlA0L25ksTxrLgdfthEcCfLIAJ8V9UOhr62u4ePEz9Pf3Y3h4\u002BEEEzHPdwns7qhG6vlXBTxslLOxoyKsV8sQBx3IOYZ8Dfc1OvNbpwck6EV5J\u002BE80tSASVxdKBgbXikb310uK69a2iophYrmgIVjnxAsd9cioJjJlAzv0HF1WcDNdQZEiNG0lh0Ekvj\u002Big9Hb9yoYXyvhXlnH4w0y3OTh2aAT7/Z40ewS0eIR0UbjZqqMaTKwqpggJo8Ep5Ipn0qW0ed34PUON86QYi9xXY1TPhmvtLtwLuShCC38sFpCgXglB\u002B0dtcEN3N3VcYM8\u002Bz1bwY/rZYyulLBD7t0gT7\u002BMFzlFM1kNXy0piBGFv9KYyVSgUKEcaUAzLaSJ33hOx\u002BqugV/o4NWkikLFwuJ9bZ88sVFGPK8jUdCxQk5pRNER\u002BiFul00oFGp7nYRPTjfg0tkmfNrXgHavhDeoYqpl9o4NJj8sRMa1QxRQIHd\u002B3lTxHXF7lZ55mi\u002BSt9Uye8cGkx8WYiN1TYND4BXxPVXRNwnlQIq\u002BvVvCpTsKFkh2CxZ2qQlTqRRvrn9GamuLuv9fB3ijtdXJeK7FhceIimeaHbyCPvwtjxdPuPBSm2tPHgx7eIn\u002BRRGUi7uYnZnF1J0FLCeWuTIGpjybzdgz28ATjzjwfKsbsxkVmyWT17tBXdrsFtFVL/OroULFcJ8iSVAhtHhkRIINCJc7UaT37R3tXFk1ent7\u002BVNQFGWB7p7AYk4LfH47D8o1mqixLq8oOEfJfLnVhQ8oghBFd9rvxC0q5VdDdRg\u002B5VUfdYnrlD\u002BVazoAAl1mEVMQRhQdI2QEsZSK65usW1VKPig/Ijao4Lupu8\u002B0uBGlSHubnOisl5ZkQXrfNLUlW1dN8CqmD0VUM6w3i5o5tFTQA39SEpNksfoq8FNUJ4mOp0k5eX6NbtbL9FEfpWt8295SE3ttcpxfFbpFP6aP\u002BwV7egiAvwHCoDGo\u002BzxcpAAAAABJRU5ErkJggg==",
+              "WhenOpened": "2024-10-24T12:11:18.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminLogin.aspx",
+              "DocumentMoniker": "E:\\BookShop\\BookShop\\BookShop.WebUI\\AdminPlatform\\AdminLogin.aspx",
+              "RelativeDocumentMoniker": "BookShop.WebUI\\AdminPlatform\\AdminLogin.aspx",
+              "ToolTip": "E:\\BookShop\\BookShop\\BookShop.WebUI\\AdminPlatform\\AdminLogin.aspx",
+              "RelativeToolTip": "BookShop.WebUI\\AdminPlatform\\AdminLogin.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-10-24T12:11:18.741Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 69,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 138,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d375ef0d-9946-4920-bae8-e432ebc42c55}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -13,7 +13,7 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookShop.Model", "BookShop.
 EndProject
 Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "BookShop.WebUI", "BookShop.WebUI\", "{5F786475-DA11-40F2-BE2F-D2458A2D6875}"
 	ProjectSection(WebsiteProperties) = preProject
-		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.0"
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.8"
 		ProjectReferences = "{a9527892-88c9-40b2-8ddb-1cc01dc76c3c}|BookShop.Model.dll;{a80fd4f2-5c4b-40f1-ad5c-e21527e41fce}|BookShop.BLL.dll;{7cf99fae-fcfd-4de4-beda-64f16c60092c}|BookShop.Common.dll;{0ffac9a3-acda-489e-8150-8f92218caba1}|BookShop.DAL.dll;"
 		Debug.AspNetCompiler.VirtualPath = "/BookShop.WebUI"
 		Debug.AspNetCompiler.PhysicalPath = "BookShop.WebUI\"

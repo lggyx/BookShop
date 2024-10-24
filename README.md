@@ -171,20 +171,27 @@ ASP.NET应用系统设计与开发实战项目BookShop，完整项目在BookShop
 ## 安装教程
 1.  拉取项目
 2.  运行安装BookShop/mysql-connection-net文件夹中的文件，并添加引用
-3.  添加mybookshop数据库，运行mysql脚本
+3.  添加mybookshop数据库，运行mysql脚本，修改mysql用户权限保证可以访问
 4.  清理并重新生成解决方案
 5.  运行项目
 
 ## 使用说明
 
-1.  本项目使用.net4.5.2，可以向上兼容
-2.  在项目运行前请安装BookShop/mysql-connection-net文件夹中的文件，并添加引用
-3.	测试账号信息如下：
-	| 测试账号 | 测试用户类型 |   密码   |
-	| :------: | :----------: | :------: |
-	|  admin   |    管理员    |  123456  |
-	| jingjing |   普通用户   | jingjing |
-	|   bobo   |   VIP用户    |  123456  |
+1. 本项目使用.net4.5.2，可以向上兼容
+2. 在项目运行前请安装BookShop/mysql-connection-net文件夹中的文件，并添加引用
+3. 如果运行报下面的错误：
+
+   ![image-20241024201912888](./BookShop/BookShop.WebUI/Images/README/image-20241024201912888.png)
+
+   这个错误是MySQL-connection-net与.net Framework连接之间的BUG，经过测试
+
+   只需要用管理员身份打开源文件，注释到报错的地方即可正常运行。
+4. 测试账号信息如下：
+   | 测试账号 | 测试用户类型 |   密码   |
+   | :------: | :----------: | :------: |
+   |  admin   |    管理员    |  123456  |
+   | jingjing |   普通用户   | jingjing |
+   |   bobo   |   VIP用户    |  123456  |
 
 ## 参与贡献
 

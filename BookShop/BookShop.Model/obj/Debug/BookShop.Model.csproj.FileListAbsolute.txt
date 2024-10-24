@@ -26,3 +26,9 @@ E:\asp.net\BookShop\BookShop.Model\obj\Debug\BookShop.Model.csproj.AssemblyRefer
 E:\asp.net\BookShop\BookShop.Model\obj\Debug\BookShop.Model.csproj.CoreCompileInputs.cache
 E:\asp.net\BookShop\BookShop.Model\obj\Debug\BookShop.Model.dll
 E:\asp.net\BookShop\BookShop.Model\obj\Debug\BookShop.Model.pdb
+E:\BookShop\BookShop\BookShop.Model\bin\Debug\BookShop.Model.dll
+E:\BookShop\BookShop\BookShop.Model\bin\Debug\BookShop.Model.pdb
+E:\BookShop\BookShop\BookShop.Model\obj\Debug\BookShop.Model.csproj.AssemblyReference.cache
+E:\BookShop\BookShop\BookShop.Model\obj\Debug\BookShop.Model.csproj.CoreCompileInputs.cache
+E:\BookShop\BookShop\BookShop.Model\obj\Debug\BookShop.Model.dll
+E:\BookShop\BookShop\BookShop.Model\obj\Debug\BookShop.Model.pdb
